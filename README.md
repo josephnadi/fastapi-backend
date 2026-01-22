@@ -1,1 +1,1 @@
-# FastAPI backend
+# React frontend
